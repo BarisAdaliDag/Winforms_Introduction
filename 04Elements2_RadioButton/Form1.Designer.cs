@@ -124,6 +124,7 @@
             Controls.Add(kadinRadioButton);
             Controls.Add(erkekRadioButton);
             Name = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Form1";
             ResumeLayout(false);
             PerformLayout();

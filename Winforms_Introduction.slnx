@@ -2,5 +2,6 @@
   <Project Path="01Forms1/01Forms1.csproj" />
   <Project Path="02Elements/02Elements.csproj" />
   <Project Path="04Elements2_RadioButton/04Elements2_RadioButton.csproj" />
+  <Project Path="05Elements3_ComboBox/05Elements3_ComboBox.csproj" />
   <Project Path="Winforms_Introduction/Winforms_Introduction.csproj" />
 </Solution>
